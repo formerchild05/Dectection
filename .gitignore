@@ -1,0 +1,33 @@
+# Local Python environment and downloaded runtimes
+/.venv/
+/runtime/
+
+# Download caches, model weights, and temporary files
+/cache/
+/checkpoints/
+/temp/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local logs and secrets
+*.log
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
